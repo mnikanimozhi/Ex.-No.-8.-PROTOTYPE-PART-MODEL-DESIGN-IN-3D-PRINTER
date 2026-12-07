@@ -47,8 +47,17 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+FUSION 360:
+
+<img width="935" height="452" alt="image" src="https://github.com/user-attachments/assets/b51b8e0c-ef1c-451a-b8a0-f45e392a2899" />
+
+
+CURA:
+
+<img width="937" height="433" alt="image" src="https://github.com/user-attachments/assets/c720fac1-c9cd-46e6-818e-961421c65dd4" />
+
+### Name: KANIMOZHI K N
+### Register Number: 212225230126
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
